@@ -1,0 +1,242 @@
+{
+ "dir0": {
+  "eig": 1.4202957153320312,
+  "participation_neurons": 15.731925964355469,
+  "rho": {
+   "position": 0.032397302111130635,
+   "log_freq": -0.19742891087263897,
+   "punct": 0.09456678419109325,
+   "tok_len": 0.04196381340895044,
+   "n_strong": 0.2597207304074073,
+   "next_entropy": -0.11547509144007954,
+   "loss": -0.07835599059714951
+  },
+  "top_contexts": [
+   "' 2 @,@ 600'",
+   "' 6 @,@ 800'",
+   "' ) . \\n\\n Red'",
+   "' himself one month appeared in'",
+   "' @.@ 0 km'",
+   "' 1 @,@ 300'",
+   "' Steve Mason , as the'",
+   "' of 11 June , Admiral'",
+   "' Rhymes New and Old'",
+   "' such as a successful inc'",
+   "' track listing . The track'",
+   "' 14 @,@ 000'",
+   "' . The protective deities Bes'",
+   "' billion ( US $ 28'",
+   "' Second Europan War who'"
+  ]
+ },
+ "dir1": {
+  "eig": 0.7031983137130737,
+  "participation_neurons": 22.625965118408203,
+  "rho": {
+   "position": -0.018509863521428967,
+   "log_freq": 0.114037315987929,
+   "punct": -0.32607534704614555,
+   "tok_len": 0.0792090634488013,
+   "n_strong": -0.4950160801525075,
+   "next_entropy": 0.12622938062124173,
+   "loss": 0.04238237247703713
+  },
+  "top_contexts": [
+   "' forced to close during the'",
+   "' @-@ baked \"'",
+   "' \" and \" Blue \"'",
+   "' instruments of the time \"'",
+   "' \" tastefully tempting \"'",
+   "' \" uterine milk \"'",
+   "' to Be a Way \"'",
+   "' \" uterine milk \"'",
+   "' \" Black \" and \"'",
+   "' into the boards during a'",
+   "' precious little to do \"'",
+   "' whose real names are erased'",
+   "'-@ pop song which'",
+   "\"hu Deva 's\"",
+   "' a Way \" a \"'"
+  ]
+ },
+ "dir2": {
+  "eig": 0.36247172951698303,
+  "participation_neurons": 445.1504211425781,
+  "rho": {
+   "position": 0.0563590324665551,
+   "log_freq": -0.20517204529636032,
+   "punct": -0.04698381397799738,
+   "tok_len": 0.08082245429001758,
+   "n_strong": 0.0006246210045335405,
+   "next_entropy": -0.04241011750928772,
+   "loss": -0.047515673322798685
+  },
+  "top_contexts": [
+   "'ished during gestation via hist'",
+   "'avius , a Jesuit'",
+   "'olognese architect Ott'",
+   "' forces of Sylvain Sal'",
+   "' newly formed State of Sloven'",
+   "' start , Head Coach Scott'",
+   "' Another prominent theme isarest'",
+   "' scholars have argued , based'",
+   "' by Kadokawa Shot'",
+   "' motu proprio Ut'",
+   "' and Nahant into Wass'",
+   "' unpopularity of the PSP'",
+   "' 1942 in honor of Douglas'",
+   "' women . Competition was active'",
+   "' her free . He planned'"
+  ]
+ },
+ "dir3": {
+  "eig": 0.2865810692310333,
+  "participation_neurons": 258.2593994140625,
+  "rho": {
+   "position": -0.06295819372950523,
+   "log_freq": 0.03814744140715417,
+   "punct": -0.07726895099411246,
+   "tok_len": -0.05323365439218868,
+   "n_strong": -0.09996374110394135,
+   "next_entropy": 0.06293541242006433,
+   "loss": 0.025585917881083036
+  },
+  "top_contexts": [
+   "' for a 40 @-'",
+   "' Christian few Christian @-'",
+   "' the world , except possibly'",
+   "' It is B @-'",
+   "' reached . James Wisn'",
+   "' When Weehawken'",
+   "' of religious activity appeared .'",
+   "' make ourselves aware . '",
+   "' the work he started .'",
+   "' the fourth highest @-'",
+   "' around 700 tons bm'",
+   "'-@ fleet . She'",
+   "' , Fernandez opened a restaurant'",
+   "' of Natural History and Antiqu'",
+   "'ists ; Pts '"
+  ]
+ },
+ "dir4": {
+  "eig": 0.23886238038539886,
+  "participation_neurons": 297.40716552734375,
+  "rho": {
+   "position": -0.05774925114643089,
+   "log_freq": 0.05909377837312179,
+   "punct": -0.015008875814166229,
+   "tok_len": 0.005555176214481218,
+   "n_strong": -0.045943047575184325,
+   "next_entropy": 0.033001901236090196,
+   "loss": 0.0035023157962316984
+  },
+  "top_contexts": [
+   "' . At the same time'",
+   "' the \" Captured Rebel'",
+   "' personified the abstract notion'",
+   "' , present day North Little'",
+   "' whereas the term was rarely'",
+   "' Pictures , produced by Shinji'",
+   "' Blue Jackets allowed . Hitchcock'",
+   "'\\n\\n = = Reception'",
+   "' Animals ( PETA )'",
+   "' L. Page . Page'",
+   "' turns north toward Bridgeport'",
+   "'\\n\\n During the same time'",
+   "' for permission to hire Hitchcock'",
+   "' magic \" . Heka'",
+   "' Christmas cards ( US )'"
+  ]
+ },
+ "dir5": {
+  "eig": 0.20484817028045654,
+  "participation_neurons": 191.96353149414062,
+  "rho": {
+   "position": -0.08818373721215414,
+   "log_freq": 0.08772320621899135,
+   "punct": -0.04287085845176218,
+   "tok_len": -0.038266257370839454,
+   "n_strong": -0.07291033166710048,
+   "next_entropy": 0.05101340483169355,
+   "loss": 0.00020295930060405646
+  },
+  "top_contexts": [
+   "' @-@ Hungarian Navy'",
+   "'@ season the Blue Jackets'",
+   "' , tying Tobias Enstrom'",
+   "' the delivery of the possession'",
+   "' 1992 \u2013 93 NHL season'",
+   "' to represent them , @'",
+   "' \\n\\n The Blue Jackets'",
+   "' propelled the ship at a'",
+   "' , a filmmaker in a'",
+   "' Julian calendar , in use'",
+   "' 1987 issue of Memoir'",
+   "' by Phoenix goaltender Mike Smith'",
+   "' selected by the Buffalo Sabres'",
+   "' home of The Arkansas Museum'",
+   "' eliminated by the Philadelphia Flyers'"
+  ]
+ },
+ "dir6": {
+  "eig": 0.18445640802383423,
+  "participation_neurons": 44.08530807495117,
+  "rho": {
+   "position": 0.022152325468778024,
+   "log_freq": -0.25955869329722214,
+   "punct": -0.18536154196475485,
+   "tok_len": 0.23769222792842473,
+   "n_strong": 0.1277568317522634,
+   "next_entropy": -0.08330612263799955,
+   "loss": -0.08357707785996193
+  },
+  "top_contexts": [
+   "'es are available on vinyl'",
+   "' crews of the armored cru'",
+   "' to define the state highway'",
+   "' remained in the tower building'",
+   "' @-@ Hungarian Navy'",
+   "' area surrounding the Tower Building'",
+   "' , commander of the naval'",
+   "' draft . With the NHL'",
+   "' suitable location in the Vatican'",
+   "' contained news about a Kick'",
+   "' in major regional and international'",
+   "' h ; 8 @.'",
+   "' Wales ; 1929 \\n\\n'",
+   "' bought by the Union Navy'",
+   "' , 1893 the tower building'"
+  ]
+ },
+ "dir7": {
+  "eig": 0.17835018038749695,
+  "participation_neurons": 330.2015686035156,
+  "rho": {
+   "position": 0.04060346106341703,
+   "log_freq": 0.19340846070197115,
+   "punct": 0.12898196676622953,
+   "tok_len": -0.1547196302274337,
+   "n_strong": -0.10173603148634949,
+   "next_entropy": 0.07726012361398336,
+   "loss": 0.03789777026633084
+  },
+  "top_contexts": [
+   "' . \\n\\n In 1940'",
+   "' included the works of Kate'",
+   "' of the hills and Roman'",
+   "' the historical kings of Egypt'",
+   "'ipod . Larger'",
+   "' applied to many of Egypt'",
+   "' turn was relieved in May'",
+   "' the boards during a college'",
+   "' inch long telescope to Pope'",
+   "' 1787 , it was'",
+   "' and minor league defenseman Taylor'",
+   "' . \\n\\n In 2015'",
+   "' posthumously in 1988'",
+   "' of postcards for Raphael'",
+   "' was offered a contract by'"
+  ]
+ }
+}

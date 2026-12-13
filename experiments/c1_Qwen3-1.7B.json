@@ -1,0 +1,30 @@
+{
+ "clean": {
+  "wiki_KL": 0.0,
+  "wiki_loss": 3.1577131350835166,
+  "math_solution_loss": 2.1032594123482706,
+  "math_acc": 0.5,
+  "math_mean_len": 986.92
+ },
+ "mean": {
+  "wiki_KL": 0.46581479410330456,
+  "wiki_loss": 3.459639588991801,
+  "math_solution_loss": 1.9473893508315085,
+  "math_acc": 0.43,
+  "math_mean_len": 1124.23
+ },
+ "sign": {
+  "wiki_KL": 0.17413227011760077,
+  "wiki_loss": 3.2338526248931885,
+  "math_solution_loss": 2.045135455131531,
+  "math_acc": 0.44,
+  "math_mean_len": 1031.22
+ },
+ "zero": {
+  "wiki_KL": 3.2466543912887573,
+  "wiki_loss": 6.292854070663452,
+  "math_solution_loss": 2.8016707530617713,
+  "math_acc": 0.03,
+  "math_mean_len": 1368.58
+ }
+}

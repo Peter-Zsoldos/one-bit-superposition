@@ -1,0 +1,24 @@
+{
+ "emb_gpt2~emb_pythia": {
+  "unrelated_partial": 0.3735363602915789,
+  "all_pairs_spearman": 0.5535908014540225,
+  "n_unrel": 22437
+ },
+ "emb_gpt2~emb_qwen": {
+  "unrelated_partial": 0.4316765612206596,
+  "all_pairs_spearman": 0.6020490629397914,
+  "n_unrel": 22437
+ },
+ "emb_pythia~emb_qwen": {
+  "unrelated_partial": 0.22236773615849859,
+  "all_pairs_spearman": 0.42527215091916015,
+  "n_unrel": 22437
+ },
+ "ctx_gpt2~ctx_pythia": {
+  "unrelated_partial": 0.5805250549111857,
+  "all_pairs_spearman": 0.7633480984323987,
+  "n_unrel": 300
+ },
+ "n_words": 1052,
+ "n_ctx_words": 190
+}

@@ -1,0 +1,13 @@
+{
+ "mode": "neuron",
+ "layer": 6,
+ "n_units": 3063,
+ "n_unrelated": 974,
+ "partial_next": 0.13257421866230873,
+ "next_ratio_top": 1.058388113975525,
+ "spelling_ratio_top": 0.5259613278989895,
+ "meaning_ratio_top": 1.1487325429916382,
+ "meaning_top": 0.15239708125591278,
+ "meaning_random": 0.13266541063785553,
+ "partial_meaning": -0.003887494148895475
+}

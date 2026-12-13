@@ -1,0 +1,12 @@
+torch>=2.4
+transformers>=4.46
+huggingface_hub
+sae_lens
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+bitsandbytes
+sentence-transformers
+pyarrow

@@ -1,0 +1,368 @@
+{
+ "n_features": 7005,
+ "n_unrelated_pairs": 247768,
+ "cos_sd": 0.04763749986886978,
+ "partial_next": -0.0050120133143636385,
+ "partial_role": -0.018426299190598117,
+ "partial_next_all_pairs": 0.003830485629562422,
+ "next_sim_random_unrelated": 0.14198176562786102,
+ "next_sim_top1pct_pos": 0.2042067050933838,
+ "next_sim_top1pct_neg": 0.16527485847473145,
+ "next_ratio_pos": 1.4382600764989528,
+ "next_ratio_neg": 1.1640569318451948,
+ "role_sim_random_unrelated": 0.5761513710021973,
+ "role_sim_top1pct_pos": 0.6288267970085144,
+ "role_sim_top1pct_neg": 0.6185365319252014,
+ "role_ratio_pos": 1.0914263658085026,
+ "role_ratio_neg": 1.0735660159052933,
+ "examples": [
+  {
+   "cos": 0.74,
+   "A_fires_on": [
+    " s",
+    " S",
+    " F",
+    " G",
+    " L"
+   ],
+   "B_fires_on": [
+    " the",
+    " a",
+    " with",
+    " in",
+    " \""
+   ],
+   "A_next": [
+    " ,",
+    " ",
+    " of",
+    ".",
+    "s"
+   ],
+   "B_next": [
+    " a",
+    " the",
+    " with",
+    " The",
+    "th"
+   ]
+  },
+  {
+   "cos": 0.667,
+   "A_fires_on": [
+    " in",
+    " with",
+    " to",
+    " as",
+    " for"
+   ],
+   "B_fires_on": [
+    " .",
+    " :",
+    " ;",
+    " was",
+    " than"
+   ],
+   "A_next": [
+    " the",
+    " a",
+    " his",
+    " their",
+    " those"
+   ],
+   "B_next": [
+    " \"",
+    " ",
+    " The",
+    " G",
+    " As"
+   ]
+  },
+  {
+   "cos": 0.622,
+   "A_fires_on": [
+    " ,",
+    " and",
+    " .",
+    " or",
+    " who"
+   ],
+   "B_fires_on": [
+    " was",
+    " is",
+    " were",
+    " be",
+    " as"
+   ],
+   "A_next": [
+    " the",
+    " and",
+    " his",
+    " but",
+    " R"
+   ],
+   "B_next": [
+    " a",
+    " the",
+    " born",
+    " not",
+    " unable"
+   ]
+  },
+  {
+   "cos": 0.612,
+   "A_fires_on": [
+    " two",
+    " first",
+    " second",
+    " four",
+    " last"
+   ],
+   "B_fires_on": [
+    " all",
+    " All",
+    " throughout",
+    " both"
+   ],
+   "A_next": [
+    " @",
+    " stage",
+    " and",
+    " ship",
+    " years"
+   ],
+   "B_next": [
+    " the",
+    " of",
+    " things",
+    " living",
+    " Times"
+   ]
+  },
+  {
+   "cos": 0.609,
+   "A_fires_on": [
+    " 3",
+    " three",
+    " III",
+    "3",
+    " Three"
+   ],
+   "B_fires_on": [
+    " 6"
+   ],
+   "A_next": [
+    " :",
+    " @",
+    " days",
+    " was",
+    " –"
+   ],
+   "B_next": [
+    " @",
+    " m",
+    " –",
+    " in",
+    " D"
+   ]
+  },
+  {
+   "cos": 0.583,
+   "A_fires_on": [
+    " T"
+   ],
+   "B_fires_on": [
+    " V"
+   ],
+   "A_next": [
+    "otten",
+    "uck",
+    ".",
+    "GS",
+    "ame"
+   ],
+   "B_next": [
+    "alky",
+    "atic",
+    "ai",
+    "icks",
+    "erve"
+   ]
+  },
+  {
+   "cos": 0.579,
+   "A_fires_on": [
+    "hetic",
+    "orns",
+    "ouse",
+    "ay",
+    "rop"
+   ],
+   "B_fires_on": [
+    " Arkansas",
+    " game",
+    " stage",
+    " of",
+    " place"
+   ],
+   "A_next": [
+    " ,",
+    " Club",
+    ".",
+    " Kumar",
+    "ite"
+   ],
+   "B_next": [
+    " of",
+    " ,",
+    " .",
+    " in",
+    " ="
+   ]
+  },
+  {
+   "cos": 0.576,
+   "A_fires_on": [
+    " at",
+    " At"
+   ],
+   "B_fires_on": [
+    " not",
+    " only",
+    " Not",
+    " never",
+    " either"
+   ],
+   "A_next": [
+    " the",
+    " Little",
+    " a",
+    " home",
+    "um"
+   ],
+   "B_next": [
+    " a",
+    " in",
+    " even",
+    " as",
+    " \""
+   ]
+  },
+  {
+   "cos": 0.527,
+   "A_fires_on": [
+    "\n\n"
+   ],
+   "B_fires_on": [
+    " ,",
+    " :",
+    " @",
+    " is",
+    " ="
+   ],
+   "A_next": [
+    " =",
+    " The",
+    " Flower",
+    " In",
+    " A"
+   ],
+   "B_next": [
+    "-",
+    " who",
+    " a",
+    " the",
+    " in"
+   ]
+  },
+  {
+   "cos": 0.505,
+   "A_fires_on": [
+    " there",
+    " There"
+   ],
+   "B_fires_on": [
+    " all",
+    " All",
+    " throughout",
+    " both"
+   ],
+   "A_next": [
+    " are",
+    " '",
+    " is",
+    " were",
+    " was"
+   ],
+   "B_next": [
+    " the",
+    " of",
+    " things",
+    " living",
+    " Times"
+   ]
+  },
+  {
+   "cos": 0.502,
+   "A_fires_on": [
+    " =",
+    " ",
+    " and",
+    " .",
+    " ,"
+   ],
+   "B_fires_on": [
+    " the",
+    " in",
+    " rest",
+    " a",
+    " to"
+   ],
+   "A_next": [
+    " ",
+    "\n\n",
+    " =",
+    "-",
+    " as"
+   ],
+   "B_next": [
+    " of",
+    "-",
+    " a",
+    " the",
+    " on"
+   ]
+  },
+  {
+   "cos": 0.495,
+   "A_fires_on": [
+    " he",
+    " He",
+    " she",
+    " She",
+    " him"
+   ],
+   "B_fires_on": [
+    " it",
+    " It",
+    " he",
+    " they",
+    " Its"
+   ],
+   "A_next": [
+    " was",
+    " had",
+    " played",
+    " has",
+    " Lead"
+   ],
+   "B_next": [
+    " was",
+    " is",
+    " .",
+    " has",
+    " to"
+   ]
+  }
+ ]
+}

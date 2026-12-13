@@ -1,0 +1,61 @@
+{
+ "counts": {
+  "QUOTE": 222,
+  "FUNC": 5292,
+  "OTHER": 10643,
+  "PUNCT": 1824,
+  "NAME": 2367,
+  "PIECE": 2721,
+  "NUM": 731
+ },
+ "dCE_background": 0.40557485818862915,
+ "q": 0.2,
+ "dCE_headline": 0.5271381139755249,
+ "selectivity": {
+  "NUM": {
+   "n": 731,
+   "S_background": 0.8325104713439941,
+   "S_headline": 0.9921364188194275,
+   "ratio_bg_over_hd": 0.8391088843345642
+  },
+  "QUOTE": {
+   "n": 222,
+   "S_background": 0.22166939079761505,
+   "S_headline": 0.33817681670188904,
+   "ratio_bg_over_hd": 0.6554837226867676
+  },
+  "PIECE": {
+   "n": 2721,
+   "S_background": 3.509878635406494,
+   "S_headline": 1.7684205770492554,
+   "ratio_bg_over_hd": 1.9847533702850342
+  },
+  "NAME": {
+   "n": 2367,
+   "S_background": 1.0387654304504395,
+   "S_headline": 1.0292125940322876,
+   "ratio_bg_over_hd": 1.0092816352844238
+  },
+  "FUNC": {
+   "n": 5292,
+   "S_background": 0.18719099462032318,
+   "S_headline": 0.35449114441871643,
+   "ratio_bg_over_hd": 0.5280554890632629
+  },
+  "PUNCT": {
+   "n": 1824,
+   "S_background": 0.3783458471298218,
+   "S_headline": 0.2738535702228546,
+   "ratio_bg_over_hd": 1.38156259059906
+  },
+  "OTHER": {
+   "n": 10643,
+   "S_background": 0.8881301879882812,
+   "S_headline": 1.2568053007125854,
+   "ratio_bg_over_hd": 0.7066569328308105
+  }
+ },
+ "bg_structure_hits": 1,
+ "hd_name_hit": false,
+ "all_within": false
+}

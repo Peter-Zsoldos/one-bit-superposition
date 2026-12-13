@@ -1,0 +1,10 @@
+{
+ "n_neurons": 300,
+ "cos_causal_vs_assoc_median": -0.03198372572660446,
+ "null_median": 0.002111423760652542,
+ "cos_causal_vs_directpath_median": 0.05661477893590927,
+ "frac_neurons_cos_gt_03": 0.0033333334140479565,
+ "effect_norm_median": 0.026283739134669304,
+ "assoc_norm_median": 1.3283594846725464,
+ "supported": false
+}

@@ -1,0 +1,13 @@
+{
+ "mode": "sae32",
+ "layer": 2,
+ "n_units": 3936,
+ "n_unrelated": 204577,
+ "partial_next": 0.02093544811000657,
+ "next_ratio_top": 1.0852195024490356,
+ "spelling_ratio_top": 3.3523372887706113,
+ "meaning_ratio_top": 2.0778534412384033,
+ "meaning_top": 0.3300780653953552,
+ "meaning_random": 0.15885531902313232,
+ "partial_meaning": 0.02714480645190101
+}

@@ -1,0 +1,210 @@
+{
+ "emb_gpt2~emb_pythia": {
+  "unrelated_partial": 0.41239726593050224,
+  "unrel_partial_usage": 0.3708934102000877,
+  "unrel_partial_all": 0.36171462878127025,
+  "unrel_partial_all_pos": 0.36058287888672735,
+  "pos_vs_a": 0.157272670991406,
+  "pos_vs_b": 0.1378885164753172,
+  "unrel_freq_only": 0.4148731592584568,
+  "all_pairs_spearman": 0.5542346512561488,
+  "n_unrel": 337275
+ },
+ "emb_gpt2~emb_qwen": {
+  "unrelated_partial": 0.44861501845865814,
+  "unrel_partial_usage": 0.4110516737343561,
+  "unrel_partial_all": 0.4094496086275123,
+  "unrel_partial_all_pos": 0.4085586401871099,
+  "pos_vs_a": 0.157272670991406,
+  "pos_vs_b": 0.14061512880034827,
+  "unrel_freq_only": 0.4485772085514919,
+  "all_pairs_spearman": 0.5834242680436075,
+  "n_unrel": 337275
+ },
+ "emb_pythia~emb_qwen": {
+  "unrelated_partial": 0.2614960580538182,
+  "unrel_partial_usage": 0.22747356593899226,
+  "unrel_partial_all": 0.22441364649386936,
+  "unrel_partial_all_pos": 0.22182766378245256,
+  "pos_vs_a": 0.1378885164753172,
+  "pos_vs_b": 0.14061512880034827,
+  "unrel_freq_only": 0.26314249528581907,
+  "all_pairs_spearman": 0.41882467530631057,
+  "n_unrel": 337275
+ },
+ "ctx_gpt2~ctx_pythia": {
+  "unrelated_partial": 0.640401020758926,
+  "unrel_partial_usage": 0.5636077327815231,
+  "unrel_partial_all": 0.5552643379158987,
+  "unrel_partial_all_pos": 0.5444971407608523,
+  "pos_vs_a": 0.2575476104337873,
+  "pos_vs_b": 0.2722544962230373,
+  "unrel_freq_only": 0.6407010247299818,
+  "all_pairs_spearman": 0.7449130368225385,
+  "n_unrel": 91354
+ },
+ "top_pairs": [
+  [
+   "works",
+   "activities"
+  ],
+  [
+   "reported",
+   "estimated"
+  ],
+  [
+   "units",
+   "sites"
+  ],
+  [
+   "officers",
+   "writers"
+  ],
+  [
+   "story",
+   "theme"
+  ],
+  [
+   "works",
+   "films"
+  ],
+  [
+   "believed",
+   "suggested"
+  ],
+  [
+   "works",
+   "operations"
+  ],
+  [
+   "episode",
+   "track"
+  ],
+  [
+   "elements",
+   "issues"
+  ],
+  [
+   "west",
+   "right"
+  ],
+  [
+   "religious",
+   "naval"
+  ],
+  [
+   "elements",
+   "ideas"
+  ],
+  [
+   "operations",
+   "sites"
+  ],
+  [
+   "east",
+   "right"
+  ],
+  [
+   "officers",
+   "gods"
+  ],
+  [
+   "south",
+   "right"
+  ],
+  [
+   "works",
+   "artists"
+  ],
+  [
+   "ship",
+   "highway"
+  ],
+  [
+   "north",
+   "right"
+  ],
+  [
+   "works",
+   "literature"
+  ],
+  [
+   "been",
+   "usually"
+  ],
+  [
+   "forces",
+   "events"
+  ],
+  [
+   "players",
+   "aircraft"
+  ],
+  [
+   "units",
+   "officials"
+  ],
+  [
+   "construction",
+   "completed"
+  ],
+  [
+   "local",
+   "federal"
+  ],
+  [
+   "site",
+   "property"
+  ],
+  [
+   "city",
+   "ship"
+  ],
+  [
+   "introduced",
+   "offered"
+  ],
+  [
+   "property",
+   "sites"
+  ],
+  [
+   "island",
+   "base"
+  ],
+  [
+   "units",
+   "activities"
+  ],
+  [
+   "children",
+   "woman"
+  ],
+  [
+   "figures",
+   "writers"
+  ],
+  [
+   "region",
+   "society"
+  ],
+  [
+   "population",
+   "fleet"
+  ],
+  [
+   "works",
+   "material"
+  ],
+  [
+   "modern",
+   "human"
+  ],
+  [
+   "said",
+   "estimated"
+  ]
+ ],
+ "n_words": 1500,
+ "n_ctx_words": 864
+}

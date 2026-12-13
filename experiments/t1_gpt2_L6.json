@@ -1,0 +1,10 @@
+{
+ "n_neurons": 800,
+ "n_features": 2599,
+ "rho_median": 0.049779465244323695,
+ "rho_q25": -0.07766746566992255,
+ "rho_q75": 0.12500382119853182,
+ "null_median": 0.00045172099980279965,
+ "frac_neurons_rho_gt_01": 0.33875,
+ "A_semantic_lean": false
+}

@@ -1,0 +1,242 @@
+{
+ "dir0": {
+  "eig": 0.8921569585800171,
+  "participation_neurons": 548.3239135742188,
+  "rho": {
+   "position": 0.04581122864165803,
+   "log_freq": 0.0027374099223379965,
+   "punct": 0.18263196185834354,
+   "tok_len": -0.061630355234428676,
+   "n_strong": -0.14559927614039708,
+   "next_entropy": -0.020397975054875506,
+   "loss": 0.01916351771491048
+  },
+  "top_contexts": [
+   "' Best Supporting Actress nomination .'",
+   "' \\n\\n Jacqueline Fernandez'",
+   "' ( 180 mm ) wide'",
+   "' purpose . As illustrating as'",
+   "'-@ 17 team of'",
+   "\" the series ' gameplay .\"",
+   "' streak to the Canucks .'",
+   "' 10 June , the dread'",
+   "' but \" There \\'s'",
+   "' @.@ 5 m'",
+   "' games . When he originally'",
+   "' Book of Hymns'",
+   "' fantasy drama Aladin ,'",
+   "' = \\n\\n Time On'",
+   "' up for a month .'"
+  ]
+ },
+ "dir1": {
+  "eig": 0.44439297914505005,
+  "participation_neurons": 124.99213409423828,
+  "rho": {
+   "position": 0.0764655892016918,
+   "log_freq": 0.14078855763307635,
+   "punct": -0.03254319317380692,
+   "tok_len": -0.07715003003572193,
+   "n_strong": 0.10183977584346025,
+   "next_entropy": 0.04357327053427085,
+   "loss": 0.030622787273897067
+  },
+  "top_contexts": [
+   "' beings , which modern scholars'",
+   "' fifth @-@ highest'",
+   "' any being that was the'",
+   "' credited with the creation of'",
+   "'Plus @-@ minus'",
+   "' the domestic gross of more'",
+   "'ana at the entrance to'",
+   "' The Children \u2019 s'",
+   "' to become an assistant coach'",
+   "\" and one in Barker '\"",
+   "' for the game and what'",
+   "' ) conforming to the'",
+   "' her casemate . After'",
+   "' Gunsmiths were employed'",
+   "' of the Winds ( Italian'"
+  ]
+ },
+ "dir2": {
+  "eig": 0.23034217953681946,
+  "participation_neurons": 125.03833770751953,
+  "rho": {
+   "position": 0.09548108003720285,
+   "log_freq": 0.02983421144478514,
+   "punct": -0.021616568461411585,
+   "tok_len": -0.006168083105596185,
+   "n_strong": 0.1565602999297038,
+   "next_entropy": -0.0009355111856682868,
+   "loss": -0.016301771892037978
+  },
+  "top_contexts": [
+   "' Ozawa , returned to'",
+   "' was played by Mitsu'",
+   "' as recorded by Leo XIII'",
+   "' or other forms of written'",
+   "' to better blockade the Confederate'",
+   "' Mgr . Filipp'",
+   "' Vasta Vaiya'",
+   "' Major , and named it'",
+   "'@ 9 Ma ; the'",
+   "' animal form , and finally'",
+   "' activate an ancient Valky'",
+   "' was estimated at 7 \u2013'",
+   "' breaking the armor there and'",
+   "' divine society , is the'",
+   "'@ turn , but characters'"
+  ]
+ },
+ "dir3": {
+  "eig": 0.17414183914661407,
+  "participation_neurons": 706.322265625,
+  "rho": {
+   "position": 0.08400192958566449,
+   "log_freq": 0.007635399398416678,
+   "punct": 0.24137929203667852,
+   "tok_len": -0.17635892855980073,
+   "n_strong": -0.17931002068411148,
+   "next_entropy": -0.07616012039240631,
+   "loss": -0.03170655088557127
+  },
+  "top_contexts": [
+   "' lawyer who had received an'",
+   "' . The arsenal commander received'",
+   "' Nonetheless Tattnall attempted'",
+   "' Chicago and 44 points out'",
+   "\" Ric Wake for Carey '\"",
+   "' Seiko Fujibay'",
+   "' chose to accept the dem'",
+   "' opening of the Forever 21'",
+   "' even more popular by sending'",
+   "' players while retaining the essential'",
+   "' the predominant caliber weapon in'",
+   "' was equipped with two vertical'",
+   "' \" The Nameless \"'",
+   "' but the = Background and'",
+   "' first book , Flower Fair'"
+  ]
+ },
+ "dir4": {
+  "eig": 0.14864450693130493,
+  "participation_neurons": 762.5851440429688,
+  "rho": {
+   "position": -0.007841157478689936,
+   "log_freq": 0.12814268476979845,
+   "punct": 0.13104237175765285,
+   "tok_len": -0.16503059429852204,
+   "n_strong": 0.16388739733645977,
+   "next_entropy": -0.04747371205821519,
+   "loss": -0.003105500656880317
+  },
+  "top_contexts": [
+   "' that the called off the'",
+   "' the Egyptian and the English'",
+   "' along with him . Instead'",
+   "' @.@ 3 in'",
+   "' captured by two Union monitors'",
+   "' messengers to the greater'",
+   "' , Chinese , and Taiwanese'",
+   "' Imca and Riel'",
+   "'ond\u014d , and written'",
+   "' site later became Fort Logan'",
+   "'.@ 9 Ma ;'",
+   "' series . Employing the'",
+   "' with the last two series'",
+   "' di Pompei observatory'",
+   "' of the war with the'"
+  ]
+ },
+ "dir5": {
+  "eig": 0.1280956119298935,
+  "participation_neurons": 630.1812133789062,
+  "rho": {
+   "position": 0.06253828103749029,
+   "log_freq": 0.27180867505987444,
+   "punct": 0.005969499586372608,
+   "tok_len": -0.11265164694945276,
+   "n_strong": 0.36293209422812056,
+   "next_entropy": 0.0480110624726044,
+   "loss": 0.007496990814215394
+  },
+  "top_contexts": [
+   "'@ 000 pounds ( 6'",
+   "\" Art Society 's poster\"",
+   "' discarded when caught , it'",
+   "' an item number ( music'",
+   "' worked principally in watercolor'",
+   "' Talent World Stage Live \"'",
+   "' even the creator god could'",
+   "' the annual Nile flood that'",
+   "',@ 000 ihp'",
+   "' the form of a circular'",
+   "' Canada Cup , but subsequently'",
+   "' by 3 inches ( 76'",
+   "' a network economy , mobility'",
+   "' the game would go after'",
+   "' the project during development was'"
+  ]
+ },
+ "dir6": {
+  "eig": 0.12264882773160934,
+  "participation_neurons": 585.7391967773438,
+  "rho": {
+   "position": 0.043259318440290274,
+   "log_freq": 0.10147247056966754,
+   "punct": 0.007412083904343941,
+   "tok_len": 0.039994459514096234,
+   "n_strong": 0.2113634885531513,
+   "next_entropy": 0.05990090772608513,
+   "loss": 0.048932094138783765
+  },
+  "top_contexts": [
+   "' time leading scorer , Ron'",
+   "' in the Forces , St'",
+   "' The MacArthur Museum of Arkansas'",
+   "' telegraph dispatched from Arkansas'",
+   "' fueling procession sentiment . The'",
+   "' During training camp , Dek'",
+   "' been almost completely exhausted ,'",
+   "' the balance data in a'",
+   "' the losing streak against the'",
+   "' , posting a 3 \u2013'",
+   "' Richards would remain as head'",
+   "' and Apep ,'",
+   "' to freeze at 1 @'",
+   "' \" Vision of Love \"'",
+   "' , and the material were'"
+  ]
+ },
+ "dir7": {
+  "eig": 0.11214244365692139,
+  "participation_neurons": 597.34765625,
+  "rho": {
+   "position": 0.04388938987984633,
+   "log_freq": 0.316973000041103,
+   "punct": 0.036531131051532585,
+   "tok_len": -0.1383347494769248,
+   "n_strong": 0.3699064741262827,
+   "next_entropy": 0.09732768130320789,
+   "loss": 0.01221273085590386
+  },
+  "top_contexts": [
+   "' the Arkansas River , present'",
+   "' to the perceived dangers of'",
+   "' . This was followed by'",
+   "' Nassau in the Bahamas'",
+   "'full 2 alongside Aksh'",
+   "' freshman year , Cullen contemplated'",
+   "\" and Shakespeare 's Boy\"",
+   "' was placed in charge of'",
+   "' Governor James Sevier Conway'",
+   "' railroad owned by BNS'",
+   "' Her father , Elroy'",
+   "' , a female Darc'",
+   "'W. Murphy . In'",
+   "' Ignazio Danti'",
+   "' established Vatican Observatory , a'"
+  ]
+ }
+}

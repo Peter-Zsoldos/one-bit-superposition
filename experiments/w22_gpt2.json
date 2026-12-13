@@ -1,0 +1,16 @@
+{
+ "background": {
+  "dCE": 0.2316721438025894,
+  "share_dCE_unchanged_top1": 0.617180437731847,
+  "KL": 0.19657020270824432,
+  "share_KL_removed_by_temperature": 0.14815270900726318
+ },
+ "headline": {
+  "dCE": 0.2777192829035911,
+  "share_dCE_unchanged_top1": 0.39983116274562214,
+  "KL": 0.36716240644454956,
+  "share_KL_removed_by_temperature": 0.14693057537078857
+ },
+ "supported": false,
+ "rejected": false
+}

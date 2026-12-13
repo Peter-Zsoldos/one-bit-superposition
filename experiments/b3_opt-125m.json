@@ -1,0 +1,43 @@
+{
+ "L2": {
+  "frac_exact_zero": 0.9791237115859985,
+  "frac_weak_positive": 0.009420111775398254,
+  "p90_median": 0.0,
+  "KL_zero": 0.007284598657861352,
+  "KL_mean": 0.004359144484624267,
+  "KL_onoff": 0.002038360049482435,
+  "KL_allpos": 0.015802581639339525,
+  "rec_onoff_vs_zero": 0.7201822440440574,
+  "rec_mean_vs_zero": 0.40159442004124835,
+  "context_frac_median": 0.758693338619651,
+  "n_neurons_ctx": 18
+ },
+ "L6": {
+  "frac_exact_zero": 0.9146803617477417,
+  "frac_weak_positive": 0.04493991285562515,
+  "p90_median": 0.0,
+  "KL_zero": 0.015373557806015015,
+  "KL_mean": 0.011521981252978245,
+  "KL_onoff": 0.003961760744762917,
+  "KL_allpos": 0.062210659186045326,
+  "rec_onoff_vs_zero": 0.7423003318585858,
+  "rec_mean_vs_zero": 0.25053254436197014,
+  "context_frac_median": 0.8517165074807618,
+  "n_neurons_ctx": 104
+ },
+ "L10": {
+  "frac_exact_zero": 0.9110947251319885,
+  "frac_weak_positive": 0.035791315138339996,
+  "p90_median": 0.0,
+  "KL_zero": 0.011152589383224646,
+  "KL_mean": 0.007972666062414646,
+  "KL_onoff": 0.003314099934262534,
+  "KL_allpos": 0.028209279601772625,
+  "rec_onoff_vs_zero": 0.70284031623656,
+  "rec_mean_vs_zero": 0.28512870074757124,
+  "context_frac_median": 0.8563940895623601,
+  "n_neurons_ctx": 103
+ },
+ "pred_i": false,
+ "pred_ii": true
+}

@@ -1,0 +1,134 @@
+{
+ "L0": {
+  "weakbit": {
+   "n_neurons": 1800,
+   "H0_median": 0.10609341412782669,
+   "context_frac_median": 0.152607262134552,
+   "context_frac_q25": 0.03443107381463051,
+   "context_frac_q75": 0.4553501605987549,
+   "prev_frac_median": 0.152607262134552,
+   "frac_neurons_context_gt_half": 0.2105555534362793,
+   "frac_neurons_token_static": 0.5472222566604614
+  },
+  "loudfire": {
+   "n_neurons": 1947,
+   "H0_median": 0.10754035413265228,
+   "context_frac_median": 0.03707795962691307,
+   "context_frac_q25": 0.009007224813103676,
+   "context_frac_q75": 0.29594874382019043,
+   "prev_frac_median": 0.03707795962691307,
+   "frac_neurons_context_gt_half": 0.11761683970689774,
+   "frac_neurons_token_static": 0.6959424614906311
+  }
+ },
+ "L2": {
+  "weakbit": {
+   "n_neurons": 2362,
+   "H0_median": 0.4275320768356323,
+   "context_frac_median": 0.6522862911224365,
+   "context_frac_q25": 0.5596469044685364,
+   "context_frac_q75": 0.7336267232894897,
+   "prev_frac_median": 0.6522862911224365,
+   "frac_neurons_context_gt_half": 0.8497036099433899,
+   "frac_neurons_token_static": 0.011007620021700859
+  },
+  "loudfire": {
+   "n_neurons": 2372,
+   "H0_median": 0.26158034801483154,
+   "context_frac_median": 0.5936103463172913,
+   "context_frac_q25": 0.4568937122821808,
+   "context_frac_q75": 0.6747822761535645,
+   "prev_frac_median": 0.5936103463172913,
+   "frac_neurons_context_gt_half": 0.6884485483169556,
+   "frac_neurons_token_static": 0.07040472328662872
+  }
+ },
+ "L4": {
+  "weakbit": {
+   "n_neurons": 2838,
+   "H0_median": 0.33562278747558594,
+   "context_frac_median": 0.765698254108429,
+   "context_frac_q25": 0.6887374520301819,
+   "context_frac_q75": 0.8312354683876038,
+   "prev_frac_median": 0.765698254108429,
+   "frac_neurons_context_gt_half": 0.9626497030258179,
+   "frac_neurons_token_static": 0.002114164875820279
+  },
+  "loudfire": {
+   "n_neurons": 2836,
+   "H0_median": 0.2650904059410095,
+   "context_frac_median": 0.7146437764167786,
+   "context_frac_q25": 0.6199550628662109,
+   "context_frac_q75": 0.7842199802398682,
+   "prev_frac_median": 0.7146437764167786,
+   "frac_neurons_context_gt_half": 0.8998590111732483,
+   "frac_neurons_token_static": 0.011988717131316662
+  }
+ },
+ "L6": {
+  "weakbit": {
+   "n_neurons": 2939,
+   "H0_median": 0.30547261238098145,
+   "context_frac_median": 0.8090911507606506,
+   "context_frac_q25": 0.7365038394927979,
+   "context_frac_q75": 0.8622649312019348,
+   "prev_frac_median": 0.8090911507606506,
+   "frac_neurons_context_gt_half": 0.9772030711174011,
+   "frac_neurons_token_static": 0.0003402517759241164
+  },
+  "loudfire": {
+   "n_neurons": 2971,
+   "H0_median": 0.2827340364456177,
+   "context_frac_median": 0.7553549408912659,
+   "context_frac_q25": 0.6651853322982788,
+   "context_frac_q75": 0.8178654909133911,
+   "prev_frac_median": 0.7553549408912659,
+   "frac_neurons_context_gt_half": 0.9060922861099243,
+   "frac_neurons_token_static": 0.013126893900334835
+  }
+ },
+ "L8": {
+  "weakbit": {
+   "n_neurons": 2965,
+   "H0_median": 0.2978001832962036,
+   "context_frac_median": 0.8167774677276611,
+   "context_frac_q25": 0.7554624080657959,
+   "context_frac_q75": 0.8665929436683655,
+   "prev_frac_median": 0.8167774677276611,
+   "frac_neurons_context_gt_half": 0.9915683269500732,
+   "frac_neurons_token_static": 0.0003372681385371834
+  },
+  "loudfire": {
+   "n_neurons": 2995,
+   "H0_median": 0.2870512008666992,
+   "context_frac_median": 0.7510477304458618,
+   "context_frac_q25": 0.6707730293273926,
+   "context_frac_q75": 0.817163348197937,
+   "prev_frac_median": 0.7510477304458618,
+   "frac_neurons_context_gt_half": 0.9439065456390381,
+   "frac_neurons_token_static": 0.0026711185928434134
+  }
+ },
+ "L10": {
+  "weakbit": {
+   "n_neurons": 3009,
+   "H0_median": 0.31282374262809753,
+   "context_frac_median": 0.8716295957565308,
+   "context_frac_q25": 0.8162455558776855,
+   "context_frac_q75": 0.9123862981796265,
+   "prev_frac_median": 0.8716295957565308,
+   "frac_neurons_context_gt_half": 0.9930209517478943,
+   "frac_neurons_token_static": 0.00033233631984330714
+  },
+  "loudfire": {
+   "n_neurons": 3025,
+   "H0_median": 0.3309740424156189,
+   "context_frac_median": 0.8091091513633728,
+   "context_frac_q25": 0.7395685315132141,
+   "context_frac_q75": 0.8669077754020691,
+   "prev_frac_median": 0.8091091513633728,
+   "frac_neurons_context_gt_half": 0.968595027923584,
+   "frac_neurons_token_static": 0.0026446280535310507
+  }
+ }
+}

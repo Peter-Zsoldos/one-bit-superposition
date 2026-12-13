@@ -1,0 +1,61 @@
+{
+ "counts": {
+  "NUM": 864,
+  "PUNCT": 1868,
+  "OTHER": 11327,
+  "PIECE": 1836,
+  "QUOTE": 335,
+  "FUNC": 5175,
+  "NAME": 2395
+ },
+ "dCE_background": 0.2351384162902832,
+ "q": 0.2,
+ "dCE_headline": 0.27779024839401245,
+ "selectivity": {
+  "NUM": {
+   "n": 864,
+   "S_background": 0.339568167924881,
+   "S_headline": 0.8595779538154602,
+   "ratio_bg_over_hd": 0.3950405716896057
+  },
+  "QUOTE": {
+   "n": 335,
+   "S_background": 0.7950661182403564,
+   "S_headline": 2.1668903827667236,
+   "ratio_bg_over_hd": 0.3669157028198242
+  },
+  "PIECE": {
+   "n": 1836,
+   "S_background": 1.6111807823181152,
+   "S_headline": 2.2709665298461914,
+   "ratio_bg_over_hd": 0.709469199180603
+  },
+  "NAME": {
+   "n": 2395,
+   "S_background": 0.7882640361785889,
+   "S_headline": 1.5172779560089111,
+   "ratio_bg_over_hd": 0.5195251107215881
+  },
+  "FUNC": {
+   "n": 5175,
+   "S_background": 0.6324266791343689,
+   "S_headline": 1.1263877153396606,
+   "ratio_bg_over_hd": 0.5614644885063171
+  },
+  "PUNCT": {
+   "n": 1868,
+   "S_background": 0.6724042892456055,
+   "S_headline": -0.09732978790998459,
+   "ratio_bg_over_hd": -6.908514976501465
+  },
+  "OTHER": {
+   "n": 11327,
+   "S_background": 1.2241005897521973,
+   "S_headline": 0.7840381264686584,
+   "ratio_bg_over_hd": 1.561276912689209
+  }
+ },
+ "bg_structure_hits": 0,
+ "hd_name_hit": true,
+ "all_within": false
+}

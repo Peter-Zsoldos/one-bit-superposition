@@ -1,0 +1,6 @@
+*.log
+*.npy
+*.npz
+*.pt
+__pycache__/
+.env*

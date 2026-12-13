@@ -1,0 +1,21 @@
+{
+ "L2": {
+  "n": 600,
+  "dAUROC_own_median": 0.0021401310902716686,
+  "dAUROC_ctrl_median": 0.0003540596529707507,
+  "frac_own_gt_02": 0.02666666666666667
+ },
+ "L6": {
+  "n": 600,
+  "dAUROC_own_median": 0.005326756907767127,
+  "dAUROC_ctrl_median": 0.0003062120716323946,
+  "frac_own_gt_02": 0.058333333333333334
+ },
+ "L10": {
+  "n": 600,
+  "dAUROC_own_median": 0.01117437892794193,
+  "dAUROC_ctrl_median": 0.0003863594832635431,
+  "frac_own_gt_02": 0.18166666666666667
+ },
+ "supported": false
+}

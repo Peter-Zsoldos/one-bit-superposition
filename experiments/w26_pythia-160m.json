@@ -1,0 +1,29 @@
+{
+ "induction_bg": {
+  "second": 2.021253824234009,
+  "first": -0.23960936069488525
+ },
+ "induction_hd": {
+  "second": 1.9139329195022583,
+  "first": -0.3555322587490082
+ },
+ "clean_loss_first_second": [
+  17.319339752197266,
+  3.661900043487549
+ ],
+ "copy_frac": 0.07962185144424438,
+ "copy_sel_bg": 1.612017273902893,
+ "copy_sel_hd": 3.5859031677246094,
+ "dCE_bg_copy_noncopy": [
+  0.5429125428199768,
+  0.3367907702922821
+ ],
+ "dCE_hd_copy_noncopy": [
+  1.434183955192566,
+  0.3999505639076233
+ ],
+ "induction_ratio_bg_over_hd": 1.056073493296547,
+ "copy_sel_ratio": 0.4495428901739638,
+ "supported": false,
+ "rejected": false
+}

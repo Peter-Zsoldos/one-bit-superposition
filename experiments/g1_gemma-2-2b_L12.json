@@ -1,0 +1,385 @@
+{
+ "n_features": 5397,
+ "n_unrelated_pairs": 148758,
+ "cos_sd": 0.02944183349609375,
+ "partial_next": 0.03526281385577164,
+ "partial_role": 0.030142825928456154,
+ "partial_next_all_pairs": 0.032053841302905776,
+ "next_sim_random_unrelated": 0.21577052772045135,
+ "next_sim_top1pct_pos": 0.24526776373386383,
+ "next_sim_top1pct_neg": 0.2075456827878952,
+ "next_ratio_pos": 1.1367065109634833,
+ "next_ratio_neg": 0.9618815182061745,
+ "role_sim_random_unrelated": 0.6642182469367981,
+ "role_sim_top1pct_pos": 0.6871669888496399,
+ "role_sim_top1pct_neg": 0.6511662602424622,
+ "role_ratio_pos": 1.034550002229953,
+ "role_ratio_neg": 0.9803498522443063,
+ "examples": [
+  {
+   "cos": 0.496,
+   "A_fires_on": [
+    " her",
+    " She",
+    " she",
+    " Her"
+   ],
+   "B_fires_on": [
+    " their",
+    " they",
+    " them",
+    " They",
+    " theories"
+   ],
+   "A_next": [
+    " sister",
+    " was",
+    " art",
+    " \"",
+    " has"
+   ],
+   "B_next": [
+    " were",
+    " had",
+    " are",
+    " first",
+    " ."
+   ]
+  },
+  {
+   "cos": 0.454,
+   "A_fires_on": [
+    " not",
+    " would",
+    " when",
+    " although",
+    " the"
+   ],
+   "B_fires_on": [
+    " ",
+    " .",
+    " ,",
+    " '",
+    " ;"
+   ],
+   "A_next": [
+    " the",
+    " a",
+    " of",
+    " to",
+    " and"
+   ],
+   "B_next": [
+    "\n\n",
+    " Black",
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "cos": 0.399,
+   "A_fires_on": [
+    " and",
+    " with",
+    " of",
+    " as",
+    " in"
+   ],
+   "B_fires_on": [
+    " ,",
+    " (",
+    " '",
+    " s",
+    " also"
+   ],
+   "A_next": [
+    " the",
+    " February",
+    " of",
+    " on",
+    " with"
+   ],
+   "B_next": [
+    " the",
+    " ",
+    " a",
+    " in",
+    " also"
+   ]
+  },
+  {
+   "cos": 0.361,
+   "A_fires_on": [
+    " Clayton",
+    " Gambia",
+    " the",
+    " that",
+    " weapons"
+   ],
+   "B_fires_on": [
+    " Valky",
+    " feet",
+    "ria",
+    "hau",
+    " Sak"
+   ],
+   "A_next": [
+    " ,",
+    " the",
+    " .",
+    " of",
+    " C"
+   ],
+   "B_next": [
+    "ria",
+    " (",
+    " of",
+    " and",
+    " ,"
+   ]
+  },
+  {
+   "cos": 0.352,
+   "A_fires_on": [
+    " St",
+    "st",
+    " streak",
+    ".",
+    " studio"
+   ],
+   "B_fires_on": [
+    " species",
+    " sport",
+    " spread",
+    " spent",
+    " Spe"
+   ],
+   "A_next": [
+    ".",
+    "hetic",
+    " glass",
+    " ,",
+    " Center"
+   ],
+   "B_next": [
+    " the",
+    " in",
+    " of",
+    " ,",
+    " that"
+   ]
+  },
+  {
+   "cos": 0.312,
+   "A_fires_on": [
+    " of",
+    " to",
+    " for",
+    " in",
+    " the"
+   ],
+   "B_fires_on": [
+    "s",
+    " Her",
+    " Its",
+    " his",
+    " her"
+   ],
+   "A_next": [
+    " the",
+    " a",
+    " building",
+    " Valky",
+    " with"
+   ],
+   "B_next": [
+    " sister",
+    " \"",
+    " real",
+    " national",
+    " first"
+   ]
+  },
+  {
+   "cos": 0.311,
+   "A_fires_on": [
+    "alt",
+    " Carter",
+    " NHL",
+    " Jackets",
+    "niel"
+   ],
+   "B_fires_on": [
+    " Australia",
+    "aloo",
+    " years",
+    "ura",
+    " background"
+   ],
+   "A_next": [
+    " .",
+    " ,",
+    "ender",
+    " ",
+    " )"
+   ],
+   "B_next": [
+    " and",
+    " from",
+    " .",
+    " ,",
+    " to"
+   ]
+  },
+  {
+   "cos": 0.3,
+   "A_fires_on": [
+    " despite",
+    " although",
+    " though",
+    " he",
+    " they"
+   ],
+   "B_fires_on": [
+    " since",
+    " ",
+    " after",
+    " until",
+    " single"
+   ],
+   "A_next": [
+    " he",
+    " they",
+    " a",
+    " the",
+    " that"
+   ],
+   "B_next": [
+    " ",
+    " the",
+    "1",
+    " to",
+    " from"
+   ]
+  },
+  {
+   "cos": 0.298,
+   "A_fires_on": [
+    " II",
+    " Louis",
+    " Andrews",
+    " PlayStation",
+    " papilla"
+   ],
+   "B_fires_on": [
+    " annual",
+    " reform",
+    " Memorial",
+    " Championship",
+    " memorial"
+   ],
+   "A_next": [
+    " .",
+    " ,",
+    " Blues",
+    " in",
+    "e"
+   ],
+   "B_next": [
+    " .",
+    " the",
+    " in",
+    " of",
+    " and"
+   ]
+  },
+  {
+   "cos": 0.298,
+   "A_fires_on": [
+    " II",
+    " Louis",
+    " Andrews",
+    " PlayStation",
+    " papilla"
+   ],
+   "B_fires_on": [
+    " annual",
+    " reform",
+    " Memorial",
+    " Championship",
+    " memorial"
+   ],
+   "A_next": [
+    " .",
+    " ,",
+    " Blues",
+    " in",
+    "e"
+   ],
+   "B_next": [
+    " .",
+    " the",
+    " in",
+    " of",
+    " and"
+   ]
+  },
+  {
+   "cos": 0.296,
+   "A_fires_on": [
+    " and",
+    " ,"
+   ],
+   "B_fires_on": [
+    " ,",
+    " )"
+   ],
+   "A_next": [
+    " the",
+    " a",
+    " it",
+    " with",
+    " was"
+   ],
+   "B_next": [
+    " was",
+    " is",
+    " to",
+    " and",
+    " with"
+   ]
+  },
+  {
+   "cos": 0.286,
+   "A_fires_on": [
+    " II",
+    " III",
+    " XIII",
+    " X",
+    "ii"
+   ],
+   "B_fires_on": [
+    " in",
+    " inches",
+    " inch",
+    " instruments",
+    " iron"
+   ],
+   "A_next": [
+    " ,",
+    " .",
+    " in",
+    " and",
+    " was"
+   ],
+   "B_next": [
+    " ,",
+    " (",
+    " the",
+    " )",
+    " ."
+   ]
+  }
+ ]
+}

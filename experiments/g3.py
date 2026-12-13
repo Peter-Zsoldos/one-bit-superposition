@@ -1,0 +1,48 @@
+import os, json, glob, re, collections, numpy as np, torch, pandas as pd
+os.environ['CUDA_VISIBLE_DEVICES'] = ''; os.environ['HF_HUB_OFFLINE'] = '1'; torch.set_num_threads(6); np.random.seed(0)
+from transformers import AutoTokenizer, AutoModelForCausalLM, AutoModel
+from scipy.stats import spearmanr, rankdata
+H = os.path.dirname(os.path.abspath(__file__))
+f = sorted(glob.glob(os.path.expanduser('~/.cache/huggingface/hub/datasets--Salesforce--wikitext/snapshots/*/wikitext-103-raw-v1/train-00000-of-00002.parquet')))[0]
+TXT = '\n'.join(t for t in pd.read_parquet(f)['text'].tolist()[:40000] if t.strip())[:4_000_000]
+cnt = collections.Counter(re.findall(r'(?<= )[a-z]{4,12}(?= )', TXT))
+names = {'gpt2': 'gpt2', 'pythia': 'EleutherAI/pythia-160m', 'qwen': 'Qwen/Qwen2.5-1.5B-Instruct'}; toks = {k: AutoTokenizer.from_pretrained(v) for k, v in names.items()}
+W = [w for w, c in cnt.most_common(6000) if c >= 50 and all(len(t.encode(' ' + w, add_special_tokens=False)) == 1 for t in toks.values())][:1500]
+print('words', len(W), flush=True)
+st = AutoModel.from_pretrained('sentence-transformers/all-MiniLM-L6-v2'); stt = AutoTokenizer.from_pretrained('sentence-transformers/all-MiniLM-L6-v2')
+with torch.no_grad():
+    e = st(**stt(W, return_tensors='pt', padding=True)); msk = stt(W, return_tensors='pt', padding=True)['attention_mask'][..., None]
+    S = (e.last_hidden_state * msk).sum(1) / msk.sum(1); S = torch.nn.functional.normalize(S, dim=-1); SEM = (S @ S.T).numpy()
+REP = {}
+for k, v in names.items():
+    m = AutoModelForCausalLM.from_pretrained(v, torch_dtype=torch.float32).eval(); ids = [toks[k].encode(' ' + w, add_special_tokens=False)[0] for w in W]
+    REP[f'emb_{k}'] = m.get_input_embeddings().weight[ids].detach().float()
+    if k in ('gpt2', 'pythia'):
+        tk = toks[k]; enc = torch.tensor(tk(TXT[:1_500_000])['input_ids'][:300 * 128]).view(300, 128); pos = {i: j for j, i in enumerate(ids)}
+        layers = m.transformer.h if k == 'gpt2' else m.gpt_neox.layers; S_ = {}; hk = layers[6].register_forward_pre_hook(lambda mod, a: S_.__setitem__('r', a[0]))
+        acc = torch.zeros(len(W), m.config.hidden_size); n = torch.zeros(len(W))
+        with torch.no_grad():
+            for b in range(0, 300, 20):
+                m(enc[b:b + 20]); r = S_['r']; x = enc[b:b + 20]
+                for j in range(x.shape[0]):
+                    for t in range(4, 128):
+                        i = pos.get(int(x[j, t]))
+                        if i is not None and n[i] < 100: acc[i] += r[j, t]; n[i] += 1
+        hk.remove(); REP[f'ctx_{k}'] = acc / n.clamp_min(1)[:, None]; REP[f'ctx_{k}_n'] = n
+    del m
+keep = (REP['ctx_gpt2_n'] >= 10) & (REP['ctx_pythia_n'] >= 10)
+def cosm(X): X = X - X.mean(0); X = torch.nn.functional.normalize(X, dim=-1); return (X @ X.T).numpy()
+iu = np.triu_indices(len(W), 1); unrel = SEM[iu] < .15; lf = np.log(np.array([cnt[w] for w in W]))
+LF = (lf[:, None] + lf[None])[iu]
+def partial(a, b, ctrl):
+    ra, rb = rankdata(a), rankdata(b); C = np.column_stack([np.ones(len(a))] + [rankdata(c) for c in ctrl])
+    ea = ra - C @ np.linalg.lstsq(C, ra, rcond=None)[0]; eb = rb - C @ np.linalg.lstsq(C, rb, rcond=None)[0]; return float(np.corrcoef(ea, eb)[0, 1])
+res = {}
+C = {k: cosm(v)[iu] for k, v in REP.items() if not k.endswith('_n')}
+kk = keep.numpy(); pk = (kk[:, None] & kk[None])[iu]
+for a, b in (('emb_gpt2', 'emb_pythia'), ('emb_gpt2', 'emb_qwen'), ('emb_pythia', 'emb_qwen'), ('ctx_gpt2', 'ctx_pythia')):
+    sel = unrel & (pk if a.startswith('ctx') else True); sel_all = (pk if a.startswith('ctx') else np.ones_like(unrel))
+    res[f'{a}~{b}'] = dict(unrelated_partial=partial(C[a][sel], C[b][sel], [SEM[iu][sel], LF[sel]]), all_pairs_spearman=float(spearmanr(C[a][sel_all], C[b][sel_all]).correlation), n_unrel=int(sel.sum()))
+    print(a, b, res[f'{a}~{b}'], flush=True)
+res['n_words'] = len(W); res['n_ctx_words'] = int(keep.sum())
+json.dump(res, open(os.path.join(H, 'g3.json'), 'w'), indent=1)
