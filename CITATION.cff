@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "One Bit of Superposition: What Quiet MLP Neurons Carry, and Why Models Need It"
+authors:
+  - family-names: Zsoldos
+    given-names: Peter
+    affiliation: Tampere University
+date-released: 2026-12-13
+doi: 10.5281/zenodo.25156394
+license: MIT
+repository-code: "https://github.com/Peter-Zsoldos/one-bit-superposition"
+preferred-citation:
+  type: article
+  title: "One Bit of Superposition: What Quiet MLP Neurons Carry, and Why Models Need It"
+  authors:
+    - family-names: Zsoldos
+      given-names: Peter
+      affiliation: Tampere University
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25156394
+  url: "https://doi.org/10.5281/zenodo.25156394"

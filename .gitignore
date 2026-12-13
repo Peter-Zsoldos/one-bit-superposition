@@ -4,3 +4,4 @@
 *.pt
 __pycache__/
 .env*
+quickstart_result.json
